@@ -1,0 +1,10 @@
+# Environments
+venv/
+.env
+
+# Editor/Tooling
+.kiro/
+
+# Python cache (Good practice to add now)
+__pycache__/
+*.pyc

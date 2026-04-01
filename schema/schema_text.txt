@@ -1,0 +1,331 @@
+{
+  "Holding_company": [
+    "Holding_company.Holding_company_id",
+    "Holding_company.Holding_company_name",
+    "Holding_company.Holding_company_type",
+    "Holding_company.type",
+    "Holding_company.region",
+    "Holding_company.created_at"
+  ],
+  "customers": [
+    "customers.customer_id",
+    "customers.Holding_company_id",
+    "customers.customer_name",
+    "customers.industry",
+    "customers.customer_segment",
+    "customers.vertical_classification",
+    "customers.revenue_band",
+    "customers.billing_profile_id",
+    "customers.created_at"
+  ],
+  "orgs": [
+    "orgs.org_id",
+    "orgs.customer_id",
+    "orgs.org_name",
+    "orgs.org_type",
+    "orgs.fcc_frn",
+    "orgs.regulatory_id",
+    "orgs.country",
+    "orgs.region",
+    "orgs.created_at"
+  ],
+  "billing_profiles": [
+    "billing_profiles.billing_profile_id",
+    "billing_profiles.default_currency",
+    "billing_profiles.payment_terms",
+    "billing_profiles.created_at"
+  ],
+  "projects": [
+    "projects.project_id",
+    "projects.org_id",
+    "projects.customer_id",
+    "projects.project_name",
+    "projects.status",
+    "projects.created_at",
+    "projects.created_by"
+  ],
+  "projects_ai": [
+    "projects_ai.project_ai_id",
+    "projects_ai.project_id",
+    "projects_ai.project_objectives",
+    "projects_ai.project_manager_name",
+    "projects_ai.project_plan_id",
+    "projects_ai.created_at",
+    "projects_ai.created_by"
+  ],
+  "project_plan": [
+    "project_plan.project_plan_id",
+    "project_plan.project_task",
+    "project_plan.task_start_date",
+    "project_plan.task_end_date",
+    "project_plan.task_complete_percentage",
+    "project_plan.RAG_status",
+    "project_plan.task_owner"
+  ],
+  "sites": [
+    "sites.site_id",
+    "sites.project_id",
+    "sites.external_site_id",
+    "sites.facility_name",
+    "sites.site_name",
+    "sites.site_type",
+    "sites.ownership_type",
+    "sites.transformation_state",
+    "sites.created_at",
+    "sites.updated_at",
+    "sites.updated_by",
+    "sites.validated_by"
+  ],
+  "addresses": [
+    "addresses.address_id",
+    "addresses.street_line1",
+    "addresses.street_line2",
+    "addresses.city",
+    "addresses.state",
+    "addresses.zip_code",
+    "addresses.country",
+    "addresses.geo_latitude",
+    "addresses.geo_longitude",
+    "addresses.normalized_key",
+    "addresses.validation_score",
+    "addresses.validated_at",
+    "addresses.validated_by",
+    "addresses.created_at"
+  ],
+  "site_locations": [
+    "site_locations.site_location_id",
+    "site_locations.site_id",
+    "site_locations.address_id",
+    "site_locations.location_key",
+    "site_locations.is_primary",
+    "site_locations.address_validated",
+    "site_locations.created_at",
+    "site_locations.updated_at",
+    "site_locations.updated_by"
+  ],
+  "buildings": [
+    "buildings.building_id",
+    "buildings.site_location_id",
+    "buildings.building_label",
+    "buildings.floor_count",
+    "buildings.total_area_sqft",
+    "buildings.created_at"
+  ],
+  "floors": [
+    "floors.floor_id",
+    "floors.building_id",
+    "floors.floor_number",
+    "floors.usable_area_sqft"
+  ],
+  "racks": [
+    "racks.rack_id",
+    "racks.floor_id",
+    "racks.rack_label",
+    "racks.rack_type",
+    "racks.power_capacity_kw",
+    "racks.cooling_system_type"
+  ],
+  "product_models": [
+    "product_models.model_key",
+    "product_models.vendor",
+    "product_models.product_family",
+    "product_models.model",
+    "product_models.canonical_name",
+    "product_models.os_family",
+    "product_models.end_of_sale_date",
+    "product_models.end_of_support_date",
+    "product_models.created_at"
+  ],
+  "name_mappings": [
+    "name_mappings.project_id",
+    "name_mappings.raw_asset_text",
+    "name_mappings.normalized_text",
+    "name_mappings.model_key",
+    "name_mappings.confidence",
+    "name_mappings.notes"
+  ],
+  "taxonomy_towers": [
+    "taxonomy_towers.tower_id",
+    "taxonomy_towers.project_id",
+    "taxonomy_towers.tower_name"
+  ],
+  "taxonomy_categories": [
+    "taxonomy_categories.category_id",
+    "taxonomy_categories.tower_id",
+    "taxonomy_categories.category_name"
+  ],
+  "taxonomy_sub_categories": [
+    "taxonomy_sub_categories.sub_category_id",
+    "taxonomy_sub_categories.category_id",
+    "taxonomy_sub_categories.sub_category_name"
+  ],
+  "assets": [
+    "assets.asset_id",
+    "assets.project_id",
+    "assets.site_id",
+    "assets.site_location_id",
+    "assets.rack_id",
+    "assets.legacy_row_id",
+    "assets.tower_id",
+    "assets.category_id",
+    "assets.sub_category_id",
+    "assets.asset_type",
+    "assets.vendor_name",
+    "assets.make",
+    "assets.model",
+    "assets.model_key",
+    "assets.serial_number",
+    "assets.lifecycle_state",
+    "assets.support_status",
+    "assets.transformation_flag",
+    "assets.created_at",
+    "assets.updated_at",
+    "assets.updated_by"
+  ],
+  "asset_switch": [
+    "asset_switch.asset_id",
+    "asset_switch.port_count",
+    "asset_switch.number_of_ports",
+    "asset_switch.L3_switch",
+    "asset_switch.managed_switch",
+    "asset_switch.slot_id",
+    "asset_switch.number_of_vlans",
+    "asset_switch.switch_placement",
+    "asset_switch.switching_capacity_gbps",
+    "asset_switch.firmware_version"
+  ],
+  "asset_router": [
+    "asset_router.asset_id",
+    "asset_router.slot_id",
+    "asset_router.protocols_configured",
+    "asset_router.routing_capacity_gbps",
+    "asset_router.bgp_session_count",
+    "asset_router.sdwan_support_flag",
+    "asset_router.router_role",
+    "asset_router.number_of_VRF",
+    "asset_router.firmware_version",
+    "asset_router.tunnels"
+  ],
+  "asset_wifi": [
+    "asset_wifi.asset_id",
+    "asset_wifi.ssid",
+    "asset_wifi.coverage_area_sqft",
+    "asset_wifi.max_clients_supported",
+    "asset_wifi.wifi_technology",
+    "asset_wifi.wifi_type",
+    "asset_wifi.mac_id",
+    "asset_wifi.WIPS_enabled",
+    "asset_wifi.coverage_area",
+    "asset_wifi.firmware_version"
+  ],
+  "asset_fwa": [
+    "asset_fwa.asset_id",
+    "asset_fwa.carrier_name",
+    "asset_fwa.radio_SIM_type",
+    "asset_fwa.antenna_placement",
+    "asset_fwa.antenna_type",
+    "asset_fwa.frequency_band",
+    "asset_fwa.radio_tower_id",
+    "asset_fwa.number_of_wan_ports",
+    "asset_fwa.number_lan_ports",
+    "asset_fwa.wan_bandwidth",
+    "asset_fwa.provider_managed",
+    "asset_fwa.throughput_mbps",
+    "asset_fwa.firmware_version"
+  ],
+  "asset_security": [
+    "asset_security.asset_id",
+    "asset_security.appliance_type",
+    "asset_security.appliance_catagory",
+    "asset_security.inspection_throughput_gbps",
+    "asset_security.license_expiry_date",
+    "asset_security.firmware_version"
+  ],
+  "asset_mobile": [
+    "asset_mobile.asset_id",
+    "asset_mobile.imei",
+    "asset_mobile.meid",
+    "asset_mobile.os_type",
+    "asset_mobile.phone_no",
+    "asset_mobile.SIM_type",
+    "asset_mobile.rate_plan",
+    "asset_mobile.plan_billing_type",
+    "asset_mobile.mdm_enrollment_flag",
+    "asset_mobile.last_MDM_sync_date"
+  ],
+  "asset_iot": [
+    "asset_iot.asset_id",
+    "asset_iot.connectivity_type",
+    "asset_iot.telemetry_frequency",
+    "asset_iot.edge_processing_flag",
+    "asset_iot.imei",
+    "asset_iot.meid",
+    "asset_iot.os_type",
+    "asset_iot.phone_no",
+    "asset_iot.SIM_type",
+    "asset_iot.rate_plan",
+    "asset_iot.plan_billing_type",
+    "asset_iot.mdm_enrollment_flag",
+    "asset_iot.last_MDM_sync_date"
+  ],
+  "asset_edge_compute": [
+    "asset_edge_compute.asset_id",
+    "asset_edge_compute.gpu_enabled_flag",
+    "asset_edge_compute.inference_capacity",
+    "asset_edge_compute.workload_type",
+    "asset_edge_compute.CPU_Type",
+    "asset_edge_compute.memory_type",
+    "asset_edge_compute.os_type",
+    "asset_edge_compute.cloud_provider"
+  ],
+  "DAS": [
+    "DAS.asset_id",
+    "DAS.number_of_radios",
+    "DAS.inference_capacity",
+    "DAS.MOCN_radio",
+    "DAS.neutral_host",
+    "DAS.number_of_providers",
+    "DAS.provider_names"
+  ],
+  "device_generic": [
+    "device_generic.asset_id"
+  ],
+  "asset_interfaces": [
+    "asset_interfaces.interface_id",
+    "asset_interfaces.asset_id",
+    "asset_interfaces.port_name",
+    "asset_interfaces.mac_address",
+    "asset_interfaces.mtu_size",
+    "asset_interfaces.admin_state",
+    "asset_interfaces.oper_state",
+    "asset_interfaces.speed_mbps"
+  ],
+  "circuits": [
+    "circuits.circuit_id",
+    "circuits.project_id",
+    "circuits.provider_name",
+    "circuits.transport_type",
+    "circuits.bandwidth_mbps",
+    "circuits.upload_mbps",
+    "circuits.download_mbps",
+    "circuits.sla_class",
+    "circuits.status",
+    "circuits.created_at",
+    "circuits.updated_at"
+  ],
+  "circuit_endpoints": [
+    "circuit_endpoints.circuit_endpoint_id",
+    "circuit_endpoints.circuit_id",
+    "circuit_endpoints.site_location_id",
+    "circuit_endpoints.asset_id",
+    "circuit_endpoints.endpoint_role"
+  ],
+  "network_links": [
+    "network_links.link_id",
+    "network_links.a_interface_id",
+    "network_links.b_interface_id",
+    "network_links.link_capacity_mbps",
+    "network_links.protocol_type",
+    "network_links.created_at"
+  ]
+}
